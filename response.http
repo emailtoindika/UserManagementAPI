@@ -1,0 +1,24 @@
+###
+GET http://localhost:5265
+Authorization: Bearer UserManagementAPIToken
+###
+GET http://localhost:5265/2
+
+###
+POST http://Localhost:5265
+Content-Type: application/json
+
+{ "Id": 4,
+  "Name": "hh"
+}
+
+###
+PUT http://localhost:5265/4 Http/1.1
+content-Type: application/json
+
+{ "id": 4,
+  "name": "Updated version of Alice Williams"
+}
+
+###
+DELETE http://localhost:5265/1
